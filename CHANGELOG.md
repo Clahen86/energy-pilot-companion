@@ -1,5 +1,10 @@
 # Changelog – Energipilot companion
 
+## 1.4.1 – 2026-11-29
+
+- **Cheapest hour** shows the cheapest coming hour – before, it could show the first of the cheapest hours
+- Works with older Energy Pilot versions too; the fix needs Energy Pilot 0.127.0
+
 ## 1.4.0 – 2026-11-28
 
 - **Ask your AI about Energy Pilot** in your own words – "can I start the dishwasher now?", "why isn't the battery charging?", "how much did we save this month?". Gives Home Assistant's AI assistants (Google, ChatGPT, Claude or a local one) tools to look it up: what Energy Pilot does now and why, the plan, the cheapest start for an appliance, the car and the savings. Turn on **Energy Pilot** once in the assistant's settings (Settings → Voice assistants → the assistant → the AI's options). Only reads, never controls
