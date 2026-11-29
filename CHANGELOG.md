@@ -1,5 +1,10 @@
 # Changelog – Energipilot companion
 
+## 1.5.0 – 2026-11-29
+
+- New action **energy_pilot.charge_to**: fill the battery to a level by a time, with an optional date – in the cheapest hours before it, once. For automations, e.g. before a planned power cut. **energy_pilot.cancel_charge_to** drops it
+- Needs Energy Pilot 0.128.0
+
 ## 1.4.1 – 2026-11-29
 
 - **Cheapest hour** shows the cheapest coming hour – before, it could show the first of the cheapest hours
