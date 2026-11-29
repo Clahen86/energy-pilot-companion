@@ -36,6 +36,25 @@ It follows your Home Assistant theme and language, and it is updated with the En
 | **Control** | Decision · style · battery and car shadow/control · battery minimum · *Everything back to shadow* |
 | **Problem** | On when something needs a look – a warning in Energy Pilot's own check, or Home Assistant not answering |
 
+## Actions
+
+For your own automations:
+
+| | |
+|---|---|
+| **energy_pilot.charge_to** | Fill the battery to a level by a time, with an optional date – in the cheapest hours before it, once, then back to normal. Energy Pilot keeps control. Handy before a planned power cut |
+| **energy_pilot.cancel_charge_to** | Drop it again |
+
+```yaml
+action: energy_pilot.charge_to
+data:
+  soc: 95
+  time: "06:00"
+  date: "2026-12-14"   # optional – without it, the next time it's 06:00
+```
+
+It shows under *Battery targets* in Energy Pilot, where ✕ removes it. Needs Energy Pilot 0.128.0.
+
 ## Ask your AI
 
 The integration gives Home Assistant's AI assistants (Google, ChatGPT, Claude or a local one) tools to look Energy Pilot up – ask in your own words: "can I start the dishwasher now?", "why isn't the battery charging?", "when does the car charge?", "how much did we save this month?". Turn on **Energy Pilot** once under Settings → Voice assistants → your assistant → the AI's options. Only reads, never controls.
