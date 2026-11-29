@@ -1,5 +1,10 @@
 # Changelog – Energipilot companion
 
+## 1.6.0 – 2026-11-29
+
+- **Guard**: with a Tesla Powerwall or an Enphase battery, Home Assistant puts the battery back to normal by itself if the Energy Pilot app hasn't answered for 10 minutes – once, only plain settings (numbers, selects, switches), kept over a restart of Home Assistant, with a notification. When the app answers again it takes over as before
+- Needs Energy Pilot 0.130.0
+
 ## 1.5.0 – 2026-11-29
 
 - New action **energy_pilot.charge_to**: fill the battery to a level by a time, with an optional date – in the cheapest hours before it, once. For automations, e.g. before a planned power cut. **energy_pilot.cancel_charge_to** drops it
