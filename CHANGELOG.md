@@ -1,5 +1,10 @@
 # Changelog – Energipilot companion
 
+## 1.6.1 – 2026-11-30
+
+- The sensor "House use today" no longer counts as a meter in Home Assistant's statistics: it is today's use so far plus the forecast for the rest of the day, and every small dip was taken for a new meter. Old wrong totals can be removed under Developer tools → Statistics
+- Needs Energy Pilot 0.130.6
+
 ## 1.6.0 – 2026-11-29
 
 - **Guard**: with a Tesla Powerwall or an Enphase battery, Home Assistant puts the battery back to normal by itself if the Energy Pilot app hasn't answered for 10 minutes – once, only plain settings (numbers, selects, switches), kept over a restart of Home Assistant, with a notification. When the app answers again it takes over as before
