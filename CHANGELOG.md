@@ -1,5 +1,9 @@
 # Changelog – Energipilot companion
 
+## 1.6.2 – 2026-12-01
+
+- Italian: the sensors, buttons and actions now have Italian names too
+
 ## 1.6.1 – 2026-11-30
 
 - The sensor "House use today" no longer counts as a meter in Home Assistant's statistics: it is today's use so far plus the forecast for the rest of the day, and every small dip was taken for a new meter. Old wrong totals can be removed under Developer tools → Statistics
