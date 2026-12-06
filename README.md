@@ -1,5 +1,7 @@
 # Energipilot – companion integration
 
+<a href="https://ko-fi.com/clahen86"><img src="https://storage.ko-fi.com/cdn/kofi3.png?v=6" height="44" alt="Buy me a coffee at ko-fi.com"></a>
+
 Entities, buttons and the dashboard card for [Energy Pilot](https://github.com/Clahen86/Energy-pilot) in Home Assistant.
 
 Energy Pilot itself runs as an add-on (or in Docker) and does all the thinking. This integration only brings it into
@@ -70,6 +72,3 @@ The integration gives Home Assistant's AI assistants (Google, ChatGPT, Claude or
 Already have it from the add-on? Install it from HACS the same way – your entities, automations and card keep working.
 The card is then served by the integration, and the add-on no longer needs access to Home Assistant's folder.
 
----
-
-☕ If it makes your home better, you can [buy me a coffee on Ko-fi](https://ko-fi.com/clahen86). Thank you!

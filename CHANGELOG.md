@@ -1,5 +1,7 @@
 # Changelog – Energipilot companion
 
+☕ Like it? [Buy me a coffee on Ko-fi](https://ko-fi.com/clahen86) – thank you!
+
 ## 1.6.2 – 2026-12-01
 
 - Italian: the sensors, buttons and actions now have Italian names too
