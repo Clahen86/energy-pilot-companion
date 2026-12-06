@@ -69,3 +69,7 @@ The integration gives Home Assistant's AI assistants (Google, ChatGPT, Claude or
 
 Already have it from the add-on? Install it from HACS the same way – your entities, automations and card keep working.
 The card is then served by the integration, and the add-on no longer needs access to Home Assistant's folder.
+
+---
+
+☕ If it makes your home better, you can [buy me a coffee on Ko-fi](https://ko-fi.com/clahen86). Thank you!
