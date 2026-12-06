@@ -1,6 +1,6 @@
 # Energipilot – companion integration
 
-<a href="https://ko-fi.com/clahen86"><img src="https://storage.ko-fi.com/cdn/kofi3.png?v=6" height="44" alt="Buy me a coffee at ko-fi.com"></a>
+<a href="https://ko-fi.com/clahen86"><img src="https://storage.ko-fi.com/cdn/kofi3.png?v=6" height="64" alt="Buy me a coffee at ko-fi.com"></a>
 
 Entities, buttons and the dashboard card for [Energy Pilot](https://github.com/Clahen86/Energy-pilot) in Home Assistant.
 
