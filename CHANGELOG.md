@@ -4,6 +4,11 @@
 
 Like it? A coffee helps me keep making it – thank you! ☕
 
+## 1.7.0 – 2026-12-06
+
+- **Phone links**: opens Energy Pilot straight from your phone's home screen at /energy_pilot/app/<link>/, without the Home Assistant login. The links are made in the Energy Pilot app under Settings → "On your phone"; each may only view or also change things, and can be deleted on its own
+- Needs Energy Pilot 1.1.0
+
 ## 1.6.2 – 2026-12-01
 
 - Italian: the sensors, buttons and actions now have Italian names too
