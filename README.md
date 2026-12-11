@@ -46,6 +46,7 @@ For your own automations:
 |---|---|
 | **energy_pilot.charge_to** | Fill the battery to a level by a time, with an optional date – in the cheapest hours before it, once, then back to normal. Energy Pilot keeps control. Handy before a planned power cut |
 | **energy_pilot.cancel_charge_to** | Drop it again |
+| **energy_pilot.best_start** | The cheapest time to start an appliance that runs a while – give how long it runs (and its kWh or when it must be done). Answers with the start time, your own sun counted; starts nothing itself |
 
 ```yaml
 action: energy_pilot.charge_to
