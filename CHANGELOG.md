@@ -4,6 +4,13 @@
 
 Like it? A coffee helps me keep making it – thank you! ☕
 
+## 1.9.0 – 2026-12-11
+
+- Warnings from Energy Pilot's own check show in Home Assistant's Repairs, and go away by themselves when fixed
+- A Repairs message when Energy Pilot hasn't answered for 15 minutes
+- Download diagnostics (numbers and modes only – no addresses, ids or names)
+- Reconfigure: change Energy Pilot's address without removing the integration
+
 ## 1.8.1 – 2026-12-11
 
 - Energy Pilot's icon on the integration's page in Home Assistant
