@@ -4,6 +4,10 @@
 
 Like it? A coffee helps me keep making it – thank you! ☕
 
+## 1.8.0 – 2026-12-11
+
+- New action energy_pilot.best_start: give how long an appliance runs (and its kWh or when it must be done), and it answers with the cheapest start time from Energy Pilot's plan, your own sun counted - for your own buttons and scripts. It starts nothing itself
+
 ## 1.7.0 – 2026-12-06
 
 - **Phone links**: opens Energy Pilot straight from your phone's home screen at /energy_pilot/app/<link>/, without the Home Assistant login. The links are made in the Energy Pilot app under Settings → "On your phone"; each may only view or also change things, and can be deleted on its own
