@@ -4,6 +4,10 @@
 
 Like it? A coffee helps me keep making it – thank you! ☕
 
+## 1.8.1 – 2026-12-11
+
+- Energy Pilot's icon on the integration's page in Home Assistant
+
 ## 1.8.0 – 2026-12-11
 
 - New action energy_pilot.best_start: give how long an appliance runs (and its kWh or when it must be done), and it answers with the cheapest start time from Energy Pilot's plan, your own sun counted - for your own buttons and scripts. It starts nothing itself
