@@ -4,6 +4,12 @@
 
 Like it? A coffee helps me keep making it – thank you! ☕
 
+
+## 1.10.0 – 2026-12-12
+
+- The dashboard card can show Energy Pilot's new designs (Holographic, Realistic, Nature): the companion now passes the scene pictures on from the app – only those files, nothing else
+- Needs Energy Pilot 1.12.0
+
 ## 1.9.1 – 2026-12-11
 
 - Fixed: the once-a-minute Repairs check now runs in Home Assistant's own loop (1.9.0 ran it outside, which Home Assistant warns can make it unstable). Please update
