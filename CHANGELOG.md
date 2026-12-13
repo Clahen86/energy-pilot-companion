@@ -5,6 +5,12 @@
 Like it? A coffee helps me keep making it – thank you! ☕
 
 
+
+## 1.10.1 – 2026-12-13
+
+- The dashboard card can show Energy Pilot's new wide scenes and the holographic battery level: the companion now passes those pictures on too
+- Needs Energy Pilot 1.13.0
+
 ## 1.10.0 – 2026-12-12
 
 - The dashboard card can show Energy Pilot's new designs (Holographic, Realistic, Nature): the companion now passes the scene pictures on from the app – only those files, nothing else
