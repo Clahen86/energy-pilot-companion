@@ -6,6 +6,10 @@ Like it? A coffee helps me keep making it – thank you! ☕
 
 
 
+## 1.11.0 – 2026-12-18
+- The plan sensor has a forecast attribute: battery level, battery power, grid, house, sun and price for the next 24 hours, slot by slot - for your own graphs
+- Polish translation
+
 ## 1.10.1 – 2026-12-13
 
 - The dashboard card can show Energy Pilot's new wide scenes and the holographic battery level: the companion now passes those pictures on too
