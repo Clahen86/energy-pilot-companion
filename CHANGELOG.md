@@ -6,6 +6,9 @@ Like it? A coffee helps me keep making it – thank you! ☕
 
 
 
+## 1.12.0 – 2026-12-21
+- The first car's entities are named after the car too ("Polestar 4: Charge now"), like the other cars' - the entity ids stay the same, so dashboards and automations keep working
+
 ## 1.11.0 – 2026-12-18
 - The plan sensor has a forecast attribute: battery level, battery power, grid, house, sun and price for the next 24 hours, slot by slot - for your own graphs
 - Polish translation
