@@ -6,6 +6,9 @@ Like it? A coffee helps me keep making it – thank you! ☕
 
 
 
+## 1.13.0 – 2026-12-22
+- "Next car charge" (named after the first car) shows only that car's next charge, not the next charge of any car (#274)
+
 ## 1.12.0 – 2026-12-21
 - The first car's entities are named after the car too ("Polestar 4: Charge now"), like the other cars' - the entity ids stay the same, so dashboards and automations keep working
 
