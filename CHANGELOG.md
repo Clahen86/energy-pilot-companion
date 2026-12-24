@@ -6,6 +6,9 @@ Like it? A coffee helps me keep making it – thank you! ☕
 
 
 
+## 1.14.0 – 2026-12-24
+- New "Away" switch and "Home again" date: turn Away on when you leave, and the plan counts on standby use only until you're home again (needs Energy Pilot 1.45.0)
+
 ## 1.13.0 – 2026-12-22
 - "Next car charge" (named after the first car) shows only that car's next charge, not the next charge of any car (#274)
 
