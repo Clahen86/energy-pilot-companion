@@ -6,6 +6,9 @@ Like it? A coffee helps me keep making it – thank you! ☕
 
 
 
+## 1.15.0 – 2026-12-25
+- Dashboard card: the clouds and fog of Energy Pilot 1.49.0 reach the card
+
 ## 1.14.0 – 2026-12-24
 - New "Away" switch and "Home again" date: turn Away on when you leave, and the plan counts on standby use only until you're home again (needs Energy Pilot 1.45.0)
 

@@ -61,6 +61,8 @@ class SceneStaticView(HomeAssistantView):
     _art_name = re.compile(
         r"(?:future|realistic|nature)-(?:"
         r"(?:wide-)?(?:day|dusk|night)(?:-nocar|-nobatt|-none)?|mask-(?:pv|grid|batt|ev|home|level-[1-5]))\.webp"
+        # the clouds and fog drifting over the designs (Energy Pilot 1.49.0)
+        r"|wx-(?:clouds-light|clouds-dark|fog-light|fog-night|fog-holo)\.webp"
     )
 
     def __init__(self, hass: HomeAssistant) -> None:
