@@ -6,6 +6,9 @@ Like it? A coffee helps me keep making it – thank you! ☕
 
 
 
+## 1.15.1 – 2026-12-26
+- Battery minimum can be set to 0 % (needs Energy Pilot 1.50.4), and 0 % no longer shows as 10 %
+
 ## 1.15.0 – 2026-12-25
 - Dashboard card: the clouds and fog of Energy Pilot 1.49.0 reach the card
 
