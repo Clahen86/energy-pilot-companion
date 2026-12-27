@@ -6,6 +6,9 @@ Like it? A coffee helps me keep making it – thank you! ☕
 
 
 
+## 1.16.0 – 2026-12-28
+- New action "Planned run" (`energy_pilot.planned_run`): tell Energy Pilot that Home Assistant will start a machine itself (the dishwasher at the time "Best start time" gave). It shows on the Now page and counts in the plan; it starts nothing. Needs Energy Pilot 1.56.0 (#228)
+
 ## 1.15.1 – 2026-12-26
 - Battery minimum can be set to 0 % (needs Energy Pilot 1.50.4), and 0 % no longer shows as 10 %
 
