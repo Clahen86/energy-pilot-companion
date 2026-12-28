@@ -6,6 +6,9 @@ Like it? A coffee helps me keep making it – thank you! ☕
 
 
 
+## 1.17.2 – 2026-12-28
+- The "has moved" repair: staying on this repository is fine, it gets the same updates. To switch: delete the integration, remove this repository, download Energy Pilot from Energy-pilot and add the integration again
+
 ## 1.17.1 – 2026-12-28
 - The "has moved" repair gives the steps in the right order: add the Energy-pilot repository and download Energy Pilot from it first. Removing this repository first uninstalls the integration
 
