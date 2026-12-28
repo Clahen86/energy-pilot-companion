@@ -1,10 +1,5 @@
 #!/bin/sh
-# Copies the companion integration from the Energy Pilot repo (the one source) into this HACS repo, with the mark that
-# keeps the app from overwriting it. Run before each release here.
+# The integration's one source is now the Energy Pilot repository (custom_components/energy_pilot at its root). This
+# copies it here, with the marker that makes this old repository's users see a repair telling them to switch.
 set -e
-SRC=/config/opencode/energy-pilot/energy_pilot/integration/energy_pilot
-rm -rf custom_components/energy_pilot
-mkdir -p custom_components
-cp -r "$SRC" custom_components/energy_pilot
-find custom_components -name __pycache__ -prune -exec rm -rf {} +
-: > custom_components/energy_pilot/installed_from_hacs
+python3 /config/opencode/energy-pilot/scripts/sync_integration.py --old "$(cd "$(dirname "$0")" && pwd)"

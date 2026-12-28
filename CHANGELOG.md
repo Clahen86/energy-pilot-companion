@@ -6,6 +6,10 @@ Like it? A coffee helps me keep making it – thank you! ☕
 
 
 
+## 1.17.0 – 2026-12-28
+- Moved: Energy Pilot is now one repository. In HACS add https://github.com/Clahen86/Energy-pilot (type Integration) instead of this one – a repair in Home Assistant says so. This version keeps working as before
+- Adding the integration installs, starts and connects the Energy Pilot app for you when it isn't there yet (Home Assistant OS / Supervised)
+
 ## 1.16.0 – 2026-12-28
 - New action "Planned run" (`energy_pilot.planned_run`): tell Energy Pilot that Home Assistant will start a machine itself (the dishwasher at the time "Best start time" gave). It shows on the Now page and counts in the plan; it starts nothing. Needs Energy Pilot 1.56.0 (#228)
 

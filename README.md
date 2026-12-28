@@ -1,5 +1,9 @@
 # Energipilot – companion integration
 
+**Moved: Energy Pilot is now one repository – in HACS add https://github.com/Clahen86/Energy-pilot instead** (type
+Integration), and remove this one. Your settings and entities stay. This repository keeps working, and Home Assistant
+shows a repair until you have switched.
+
 <a href="https://ko-fi.com/clahen86"><img src="https://storage.ko-fi.com/cdn/kofi3.png?v=6" height="64" alt="Buy me a coffee at ko-fi.com"></a>
 
 Entities, buttons and the dashboard card for [Energy Pilot](https://github.com/Clahen86/Energy-pilot) in Home Assistant.
