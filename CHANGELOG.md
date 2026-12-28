@@ -6,6 +6,9 @@ Like it? A coffee helps me keep making it – thank you! ☕
 
 
 
+## 1.17.1 – 2026-12-28
+- The "has moved" repair gives the steps in the right order: add the Energy-pilot repository and download Energy Pilot from it first. Removing this repository first uninstalls the integration
+
 ## 1.17.0 – 2026-12-28
 - Moved: Energy Pilot is now one repository. In HACS add https://github.com/Clahen86/Energy-pilot (type Integration) instead of this one – a repair in Home Assistant says so. This version keeps working as before
 - Adding the integration installs, starts and connects the Energy Pilot app for you when it isn't there yet (Home Assistant OS / Supervised)

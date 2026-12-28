@@ -1,8 +1,9 @@
 # Energipilot – companion integration
 
-**Moved: Energy Pilot is now one repository – in HACS add https://github.com/Clahen86/Energy-pilot instead** (type
-Integration), and remove this one. Your settings and entities stay. This repository keeps working, and Home Assistant
-shows a repair until you have switched.
+**Moved: Energy Pilot is now one repository – in HACS add https://github.com/Clahen86/Energy-pilot** (type
+Integration), download Energy Pilot from it and restart Home Assistant. Don't remove this repository first – that
+uninstalls the integration. Your settings and entities stay, and this repository can stay too. Home Assistant shows a
+repair until you have switched.
 
 <a href="https://ko-fi.com/clahen86"><img src="https://storage.ko-fi.com/cdn/kofi3.png?v=6" height="64" alt="Buy me a coffee at ko-fi.com"></a>
 
